@@ -45,3 +45,5 @@ To plot the contents of a text file:
 library(rpkg)
 plot("input.txt")
 ```
+
+![Plot example](docs/barplot.webp)
