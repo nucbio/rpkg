@@ -1,4 +1,4 @@
-# r_pkg
+# rpkg
 
 A minimal R package to multiply numbers from a file and plot them.
 
@@ -6,7 +6,7 @@ A minimal R package to multiply numbers from a file and plot them.
 
 ### From directory
 ```bash
-R CMD INSTALL r_pkg
+R CMD INSTALL rpkg
 ```
 
 ### From GitHub
